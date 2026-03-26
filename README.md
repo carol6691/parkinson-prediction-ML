@@ -159,3 +159,12 @@ The dataset contains more severe than non-severe cases, which biases training to
 
 ### 2. Repeated measurements per patient
 The dataset includes multiple observations from the same 42 patients over time.
+
+## Tech stack
+
+- **Python**
+- **NumPy**
+- **Pandas**
+- **TensorFlow / Keras**
+- **scikit-learn**
+- **Matplotlib**
